@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Geeta University Digital Twin</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; font-family: Arial, sans-serif; }
+      #container { width: 100vw; height: 100vh; }
+      #info-panel { position: absolute; top: 10px; right: 10px; max-width: 320px; background: rgba(255, 255, 255, 0.9); border-radius: 8px; padding: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.2); display: none; }
+      #search { position: absolute; bottom: 16px; left: 16px; padding: 8px; border-radius: 4px; border: 1px solid #bbb; }
+      #search-btn { position: absolute; bottom: 16px; left: 230px; padding: 8px 14px; border-radius: 4px; border: none; background: #3577f5; color: white; cursor: pointer; }
+      #search-btn:hover { background: #2d66d1; }
+    </style>
+  </head>
+  <body>
+    <div id="container"></div>
+    <div id="info-panel">
+      <h3 id="building-name"></h3>
+      <p id="building-info"></p>
+    </div>
+    <input id="search" type="text" placeholder="Search for a building..." />
+    <button id="search-btn">Search</button>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
